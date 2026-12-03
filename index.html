@@ -41,7 +41,7 @@ details{background:var(--card);border:1px solid var(--line);border-radius:6px;pa
 </section>
 
 <section id="lock" class="card hide">
-  <h2>Locked</h2><p class="s">This site was reset. Enter the code to open it again.</p>
+  <h2>Locked</h2><p class="s">This site was reset. Enter the admin code to open it again.</p>
   <input id="lc" type="password" inputmode="numeric" placeholder="Code" autocomplete="off">
   <button id="lgo">Unlock</button><p class="err" id="lmsg"></p>
 </section>
@@ -65,10 +65,10 @@ details{background:var(--card);border:1px solid var(--line);border-radius:6px;pa
     <p class="s">Online means active in the last few minutes. Blocked people cannot send you private messages.</p><div id="pl"></div></div></div>
 
   <div id="pg-safety" class="hide">
-    <div class="card"><h2>Alert the admin</h2><p class="s">Shows a pop-up on the admin's screen. Nothing else happens.</p>
+    <div class="card"><h2>Alert the admin</h2><p class="s">Use only ICE. Shows a pop-up on the admin's screen. Nothing else happens.</p>
       <button id="alertBtn">Alert admin</button><p id="almsg"></p></div>
     <div class="card"><h2>Emergency wipe</h2>
-      <p class="s">Deletes every message you sent, removes your keys, and disables your account until the admin turns it back on. The admin is told.</p>
+      <p class="s">WARNING, Deletes every message you sent, removes your keys, and disables your account until the admin turns it back on. The admin is told.</p>
       <button class="bad" id="wipe">Emergency wipe</button><p id="wmsg"></p></div>
   </div>
 
@@ -84,8 +84,8 @@ details{background:var(--card);border:1px solid var(--line);border-radius:6px;pa
       <input id="gn" maxlength="40" placeholder="Group name" autocomplete="off">
       <div id="gm" style="margin-bottom:10px"></div>
       <button id="mg">Create group</button><p id="gmsg"></p><div id="gl"></div></details>
-    <details><summary>ICE: wipe everything</summary>
-      <p class="s">Deletes all messages, files, groups and key records for everyone, then locks the site until the code is typed.</p>
+    <details><summary>ICE: Hard reset</summary>
+      <p class="s">Deletes all messages, files, groups and key records for everyone, then locks the site until the admin code is typed.</p>
       <button class="bad" id="ice">ICE</button><p id="imsg"></p></details>
   </div>
 </section>
@@ -102,7 +102,8 @@ const ub=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 const RSA={name:'RSA-OAEP',hash:'SHA-256'},AES={name:'AES-GCM',length:256};
 const MAXB=10*1024*1024,CH=700000,ONLINE=240000;
 let pw='',priv=null,me='',pubs={},groups={},msgs={},cache={},media={},loading=new Set(),failed=new Set(),accts={},pres={},notes=[],blocked=new Set(),unsubs=[],timers=[],rn=0,LOCKID='',kicking=false,firstN=true;
-const isAdm=()=>me==='admin';
+const isAdm=()=>me==='admin','che';
+  #This was changed by adding admin
 const pop=t=>{$('pt').textContent=t;$('pop').classList.remove('hide')};$('pk').onclick=()=>$('pop').classList.add('hide');
 
 async function wrapKey(pass,salt){
