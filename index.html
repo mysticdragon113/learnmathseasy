@@ -102,7 +102,7 @@ const ub=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 const RSA={name:'RSA-OAEP',hash:'SHA-256'},AES={name:'AES-GCM',length:256};
 const MAXB=10*1024*1024,CH=700000,ONLINE=240000;
 let pw='',priv=null,me='',pubs={},groups={},msgs={},cache={},media={},loading=new Set(),failed=new Set(),accts={},pres={},notes=[],blocked=new Set(),unsubs=[],timers=[],rn=0,LOCKID='',kicking=false,firstN=true;
-const isAdm=()=>me==='admin','che';
+const isAdm=()=>me==='admin';
   #This was changed by adding admin
 const pop=t=>{$('pt').textContent=t;$('pop').classList.remove('hide')};$('pk').onclick=()=>$('pop').classList.add('hide');
 
