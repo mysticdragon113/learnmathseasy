@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sealed</title>
+<title>Maths</title>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
@@ -110,7 +110,7 @@ body[data-wall="lines"] #msgs{background-image:repeating-linear-gradient(45deg,t
     </div>
     <div id="views">
       <div id="v-chats"><div id="clist"></div></div>
-      <div id="v-allchats" class="hide"><div class="pad" style="padding-bottom:0"><h2>All chats</h2><p class="s">Every chat on the site. Only the owner can read these.</p><input id="asearch" placeholder="Search by name"></div><div id="alist"></div></div>
+      <div id="v-allchats" class="hide"><div class="pad" style="padding-bottom:0"><h2>All chats</h2><p class="s">Every chat on the site.</p><input id="asearch" placeholder="Search by name"></div><div id="alist"></div></div>
       <div id="v-people" class="hide pad"><h2>People</h2><p class="s">Online means active in the last few minutes. Blocked people cannot send you private messages.</p><div id="pl"></div></div>
       <div id="v-safety" class="hide pad">
         <div class="card"><h2>Clear my history</h2><p class="s">Hides all messages on this device only. Everyone else keeps their copies.</p><button class="g" id="clr">Clear my history</button></div>
@@ -133,7 +133,7 @@ body[data-wall="lines"] #msgs{background-image:repeating-linear-gradient(45deg,t
         <button class="so" id="out2" style="margin-top:14px">Sign out</button></div>
       <div id="v-settings" class="hide pad"><h2>Settings</h2><p class="s">These are saved on this device.</p>
         <label class="fl">Theme<select id="sTheme"><option value="auto">Match my device</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
-        <label class="fl">Accent colour<select id="sAcc"><option value="green">Green</option><option value="blue">Blue</option><option value="purple">Purple</option><option value="pink">Pink</option><option value="orange">Orange</option><option value="teal">Teal</option></select></label>
+        <label class="fl">Accent colour<select id="sAcc"><option value="green">Green</option><option value="blue">Blue</option><option value="purple">Purple</option><option value="pink">Pink</option><option value="orange">Orange</option><option value="teal">Teal</option><option value="red">Red</option></select></label>
         <label class="fl">Text size<select id="sSize"><option value="s">Small</option><option value="m">Medium</option><option value="l">Large</option></select></label>
         <label class="fl">Chat background<select id="sWall"><option value="default">Default</option><option value="plain">Plain</option><option value="dots">Dots</option><option value="lines">Lines</option></select></label>
         <label class="fl">Sign out when idle<select id="sIdle"><option value="0">Never</option><option value="5">After 5 minutes</option><option value="15">After 15 minutes</option><option value="30">After 30 minutes</option><option value="60">After 1 hour</option></select></label>
@@ -159,7 +159,7 @@ body[data-wall="lines"] #msgs{background-image:repeating-linear-gradient(45deg,t
           <div id="gm" style="margin-bottom:10px"></div>
           <button id="mg">Create group</button><p id="gmsg"></p><div id="gl"></div></details>
         <details><summary>Recent sign-ins</summary><button class="g" id="llAll">Load sign-ins</button><div id="lla"></div></details>
-        <details id="iceBox"><summary>ICE: wipe everything</summary>
+        <details id="iceBox"><summary>ICE: Hard reset</summary>
           <p class="s">Deletes all messages, files, groups and key records for everyone, then locks the site until the code is typed.</p>
           <button class="bad" id="ice">ICE</button><p id="imsg"></p></details>
       </div>
