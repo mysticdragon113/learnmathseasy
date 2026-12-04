@@ -133,7 +133,7 @@ body[data-wall="lines"] #msgs{background-image:repeating-linear-gradient(45deg,t
         <button class="so" id="out2" style="margin-top:14px">Sign out</button></div>
       <div id="v-settings" class="hide pad"><h2>Settings</h2><p class="s">These are saved on this device.</p>
         <label class="fl">Theme<select id="sTheme"><option value="auto">Match my device</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
-        <label class="fl">Accent colour<select id="sAcc"><option value="green">Green</option><option value="blue">Blue</option><option value="purple">Purple</option><option value="pink">Pink</option><option value="orange">Orange</option><option value="teal">Teal</option></select></label>
+        <label class="fl">Accent colour<select id="sAcc"><option value="green">Green</option><option value="blue">Blue</option><option value="purple">Purple</option><option value="pink">Pink</option><option value="red">Red</option><option value="orange">Orange</option><option value="teal">Teal</option></select></label>
         <label class="fl">Text size<select id="sSize"><option value="s">Small</option><option value="m">Medium</option><option value="l">Large</option></select></label>
         <label class="fl">Chat background<select id="sWall"><option value="default">Default</option><option value="plain">Plain</option><option value="dots">Dots</option><option value="lines">Lines</option></select></label>
         <label class="fl">Sign out when idle<select id="sIdle"><option value="0">Never</option><option value="5">After 5 minutes</option><option value="15">After 15 minutes</option><option value="30">After 30 minutes</option><option value="60">After 1 hour</option></select></label>
@@ -742,7 +742,7 @@ $('chpw').onclick=async()=>{
 };
 
 /* ---- settings ---- */
-const ACC={green:['#008069','#00a884'],blue:['#1565c0','#64b5f6'],purple:['#7b1fa2','#ba68c8'],pink:['#c2185b','#f06292'],orange:['#d84315','#ff8a65'],teal:['#00796b','#4db6ac']};
+const ACC={green:['#008069','#00a884'],blue:['#1565c0','#64b5f6'],purple:['#7b1fa2','#ba68c8'],pink:['#c2185b','#f06292'],red:['#ff0000','#d51212'],orange:['#d84315','#ff8a65'],teal:['#00796b','#4db6ac']};
 const DEF={theme:'auto',accent:'green',size:'m',wall:'default',idle:15,enter:true,previews:true,online:true,sound:true,notif:false};
 let S={...DEF};
 function applyS(){
